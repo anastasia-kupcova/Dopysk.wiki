@@ -1,1 +1,1 @@
-Welcome to the Dopysk wiki!
+Приложение "Торговые автоматы"
